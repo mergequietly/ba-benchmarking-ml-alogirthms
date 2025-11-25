@@ -1,0 +1,8 @@
+{
+  "dataset": "diabete",
+  "outputPath": "./result/ASCSR_Diabetes/",
+  "numRuns": 5,
+  "csvPath": "./Environment/Datasets/CIDS/Diabete/Diabete.csv",
+  "csvLabelColumn": "Class",
+  "preferConfig": true
+}
